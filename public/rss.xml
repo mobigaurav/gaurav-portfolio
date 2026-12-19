@@ -1,28 +1,117 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
     <channel>
-        <title>Gaurav's Blog</title>
-        <link>https://your-deployed-site.com</link>
-        <description>AI, Mobile, SaaS and Architecture Insights</description>
-        <lastBuildDate>Tue, 08 Jul 2025 18:44:42 GMT</lastBuildDate>
+        <title>Gaurav Kumar — Writing</title>
+        <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app</link>
+        <description>Case studies and engineering deep-dives on AI, mobile and AWS.</description>
+        <lastBuildDate>Sat, 19 Dec 2026 07:04:41 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Next.js RSS generator</generator>
         <language>en</language>
-        <copyright>© 2025 Gaurav</copyright>
+        <copyright>© 2026 Gaurav</copyright>
         <item>
-            <title><![CDATA[How I Built the Stock Predictor App]]></title>
-            <link>https://your-deployed-site.com/blog/ai-in-mobile-development.mdx</link>
-            <guid isPermaLink="false">https://your-deployed-site.com/blog/ai-in-mobile-development.mdx</guid>
-            <pubDate>Tue, 08 Jul 2025 00:00:00 GMT</pubDate>
-            <description><![CDATA[A walkthrough of building a real-time stock predictor using AWS Lambda and SageMaker.]]></description>
-            <author>gaurav@example.com (Gaurav Kumar)</author>
+            <title><![CDATA[How Arogya AI was built: a wellness companion on a near-zero idle budget]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-arogya-ai-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-arogya-ai-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Cited answers, ingredient scans and lab trends — on Expo, one FastAPI Lambda, Neon Postgres with pgvector, and Amazon Bedrock. The layered design, a semantic answer cache, procedural audio on CloudFront, and the guardrails a health product needs.]]></description>
+            <category>Case study</category>
         </item>
         <item>
-            <title><![CDATA[how-i-built-stock-predictor.mdx]]></title>
-            <link>https://your-deployed-site.com/blog/how-i-built-stock-predictor.mdx</link>
-            <guid isPermaLink="false">https://your-deployed-site.com/blog/how-i-built-stock-predictor.mdx</guid>
-            <pubDate>Tue, 08 Jul 2025 18:44:42 GMT</pubDate>
-            <author>gaurav@example.com (Gaurav Kumar)</author>
+            <title><![CDATA[How Dare & Truth was built: a party game with remote content and no accounts]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dare-truth-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dare-truth-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A Flutter and Riverpod game that updates its prompts without an app release — bundled content, a CDN-hosted catalog, Firebase Remote Config, deterministic daily prompts, and a one-time purchase.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[How iStreamX was built: a native SwiftUI player for playlists you already own]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Parsing real-world M3U files, signing in to Xtream providers, playing streams that demand custom headers, casting with Google Cast and AirPlay, and a one-time purchase instead of a subscription.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[How Memory Book+ was built: Flutter, presigned uploads and an agent-run delivery pipeline]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-memory-book-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-memory-book-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A photo-book and reel app for families — Flutter with Riverpod and Drift on the phone, a FastAPI Lambda with DynamoDB and private S3 behind it, AI video with an on-device fallback, and a GitHub flow where agents plan and build while a human approves.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[How Mind Pulse+ was built: a camera heart-rate scan and a stress score that never leaves the phone]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-mind-pulse-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-mind-pulse-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Rebuilding a SwiftUI wellness app in Expo for iOS and Android — a native camera module that emits three numbers per frame, pure-TypeScript signal processing, a baseline-relative stress score, and keeping the Apple Watch app.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[Rebuilding Story World: a bedtime app relaunch with spec-driven and agentic development]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-story-world-is-being-rebuilt</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-story-world-is-being-rebuilt</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Upgrading an Ionic 4 app to Ionic 9, Angular 22 and Capacitor 9, auditing a legacy AWS catalog, and designing a parent-facing "Create a Story" feature where safety, quotas and privacy come before the model.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[How Vedic AI was built: retrieval over scripture, end to end]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-vedic-ai-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-vedic-ai-was-built</guid>
+            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A case study of Vedic AI — from a 20,000-passage corpus to cited answers on iOS, Android and the web. Retrieval design, caching, the Siri integration, deployment on Elastic Beanstalk, and what I would change.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[Choosing a mobile stack in 2026: what eight shipped apps taught me]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/choosing-a-mobile-stack</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/choosing-a-mobile-stack</guid>
+            <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[SwiftUI, React Native with Expo, Flutter and Ionic with Capacitor — I have shipped on all of them. A practical decision framework based on product constraints rather than benchmarks, with the reasoning behind each of my apps.]]></description>
+            <category>Engineering</category>
+        </item>
+        <item>
+            <title><![CDATA[Agentic development in practice: shipping a studio's worth of apps with guardrails, not vibes]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/agentic-development-in-practice</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/agentic-development-in-practice</guid>
+            <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[How I use coding agents across production apps — specs before code, evidence over narrative, CI as the enforcement layer, and humans owning the merge. Concrete workflows from Memory Book+, Story World and Vedic AI.]]></description>
+            <category>Engineering</category>
+        </item>
+        <item>
+            <title><![CDATA[Deploying a FastAPI Backend to AWS Elastic Beanstalk: An End-to-End Architect's Guide]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/fastapi-on-elastic-beanstalk</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/fastapi-on-elastic-beanstalk</guid>
+            <pubDate>Tue, 23 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A FastAPI backend isn't a static bundle, so the deploy story is different. You have stateful dependencies (Postgres, Redis, Pinecone), long-lived requests (LLM calls), schema migrations that have to run before the new code goes live, and webhooks that can't drop. Here's the full pattern — every file, every option, every footgun — for a Python service that survives platform upgrades, RDS failovers, and 3 AM webhook storms.]]></description>
+            <category>Engineering</category>
+        </item>
+        <item>
+            <title><![CDATA[Deploying a Vite + React SPA to AWS Elastic Beanstalk on a Docker Platform: An End-to-End Architect's Guide]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/react-spa-on-elastic-beanstalk</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/react-spa-on-elastic-beanstalk</guid>
+            <pubDate>Tue, 23 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[The Node.js platform looks easier on day one. The Docker platform stops hurting on day thirty. Here's the full pattern — every file, every option, every footgun — for taking a Vite-built React app from `npm run dev` to a production EB environment that survives instance memory pressure, deprecated platforms, and zero-downtime cutovers.]]></description>
+            <category>Engineering</category>
+        </item>
+        <item>
+            <title><![CDATA[It's Not "Frontend + Backend" — The Real Production Stack]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/the-real-production-stack</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/the-real-production-stack</guid>
+            <pubDate>Tue, 23 Jun 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A reality check for engineers, founders, and tech leads who think shipping a real product is two boxes on a whiteboard. Walking through every layer of a production AI app — domain registration to push notifications to cost optimization — using a real shipped system as the worked example.]]></description>
+            <category>Engineering</category>
+        </item>
+        <item>
+            <title><![CDATA[How I Built the Stock Predictor App]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-i-built-stock-predictor</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-i-built-stock-predictor</guid>
+            <pubDate>Tue, 08 Jul 2025 00:00:00 GMT</pubDate>
+            <description><![CDATA[A walkthrough of building a real-time stock predictor using AWS Lambda and SageMaker.]]></description>
+            <category>Engineering</category>
         </item>
     </channel>
 </rss>

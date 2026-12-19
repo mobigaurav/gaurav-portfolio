@@ -1,37 +1,53 @@
-// app/layout.tsx
 import "./globals.css";
-import { Inter } from "next/font/google";
-import Link from "next/link";
+import type { Metadata, Viewport } from "next";
+import { Inter, Instrument_Serif } from "next/font/google";
+import { SiteHeader } from "@/components/site-header";
+import { SiteFooter } from "@/components/site-footer";
+import { site } from "@/lib/site";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
+const serif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-serif",
+  display: "swap",
+});
 
-export const metadata = {
-  title: "Gaurav Kumar | Portfolio",
-  description: "AI + Mobile Developer | SaaS Builder | Solution Architect",
+export const metadata: Metadata = {
+  metadataBase: new URL(site.url),
+  title: { default: site.title, template: `%s · ${site.name}` },
+  description: site.description,
+  authors: [{ name: site.name, url: site.url }],
+  openGraph: {
+    type: "website",
+    siteName: site.studio,
+    title: site.title,
+    description: site.description,
+    url: site.url,
+  },
+  twitter: { card: "summary_large_image", title: site.title, description: site.description },
+  alternates: { types: { "application/rss+xml": "/rss.xml" } },
+};
+
+export const viewport: Viewport = {
+  themeColor: "#08080b",
+  colorScheme: "dark",
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
-      <body className={inter.className + " min-h-screen flex flex-col"}>
-        <header className="w-full bg-gray-100 py-4 px-6 shadow-md flex justify-between items-center">
-          <Link href="/" className="text-xl font-semibold">
-            Gaurav Kumar
-          </Link>
-          <nav className="space-x-6 text-sm">
-            <Link href="/">Home</Link>
-            <Link href="/projects">Projects</Link>
-            <Link href="/blog">Blog</Link>
-            <Link href="/contact">Contact</Link>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
-          </nav>
-        </header>
-
-        <main className="flex-grow container mx-auto px-4 py-8">{children}</main>
-
-        <footer className="text-center text-sm text-gray-500 py-6 border-t">
-          © {new Date().getFullYear()} Gaurav Kumar — All rights reserved.
-        </footer>
+    <html lang="en" className={`${inter.variable} ${serif.variable}`}>
+      <body className="relative min-h-screen overflow-x-hidden font-sans">
+        <a
+          href="#main"
+          className="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-[60] focus:rounded-full focus:bg-paper focus:px-4 focus:py-2 focus:text-ink"
+        >
+          Skip to content
+        </a>
+        <SiteHeader />
+        <main id="main">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );
