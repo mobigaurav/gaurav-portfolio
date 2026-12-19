@@ -1,0 +1,128 @@
+[
+  {
+    "title": "We generated an app’s sound library with 500 lines of Python and shipped it from S3",
+    "url": "https://mobigaurav.medium.com/we-generated-an-apps-sound-library-with-500-lines-of-python-and-shipped-it-from-s3-760b64763817",
+    "date": "2026-12-05",
+    "tags": [
+      "aws",
+      "mobile-development",
+      "python"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/1024/1*S8JfRATgkHXkCQCjRF-p3Q.png",
+    "excerpt": "Seamless loops, content-hashed files, a private bucket behind CloudFront, and a manifest that lets us add sounds without an app release.",
+    "readingMinutes": 8
+  },
+  {
+    "title": "Production System Design for AI Apps: A Frontend-to-Backend Architect’s Field Guide",
+    "url": "https://mobigaurav.medium.com/production-system-design-for-ai-apps-a-frontend-to-backend-architects-field-guide-203160bd4f13",
+    "date": "2026-06-30",
+    "tags": [],
+    "image": null,
+    "excerpt": "CAP theorem, database concurrency, rate limiting, caching, React and React Native, observability, and the dozen smaller decisions that separate a side project from a system that survives real users. Drawn from…",
+    "readingMinutes": 25
+  },
+  {
+    "title": "One Config to Rule Them All: Shipping Siri Shortcuts in a React Native App Without Losing My Mind",
+    "url": "https://mobigaurav.medium.com/one-config-to-rule-them-all-shipping-siri-shortcuts-in-a-react-native-app-without-losing-my-mind-d4892414af5d",
+    "date": "2026-06-07",
+    "tags": [
+      "android",
+      "react",
+      "ios"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/1024/1*UtSD0H-Vlh_qtPoZ09uLxA.jpeg",
+    "excerpt": "How we went from “Hey Siri, open my app” being literally impossible in React Native to a single JSON file generating native Swift App Intents, Android App Shortcuts, Spotlight entries, and Google Assistant App…",
+    "readingMinutes": 9
+  },
+  {
+    "title": "Building a Real-Time RAG System That Survives Production Traffic",
+    "url": "https://mobigaurav.medium.com/building-a-real-time-rag-system-that-survives-production-traffic-e8f9946d39d0",
+    "date": "2026-05-30",
+    "tags": [
+      "ai",
+      "python",
+      "ai-agent"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/800/1*qdfooG-M8hdqo7AXVXj7_g.webp",
+    "excerpt": "Most RAG tutorials get you to “it works on my machine.” Production is where the assumptions die: latency budgets, cost spikes, cache invalidation, embedding drift, and the moment your vector DB returns five…",
+    "readingMinutes": 7
+  },
+  {
+    "title": "Auth is Hard: Simplifying Full-Stack AWS Cognito Authentication in React & React Native",
+    "url": "https://mobigaurav.medium.com/auth-is-hard-simplifying-full-stack-aws-cognito-authentication-in-react-react-native-7d8f42aa6095",
+    "date": "2025-11-28",
+    "tags": [
+      "react",
+      "authentication",
+      "react-native"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/250/1*ztsrDRgpz5miRiDQX4U5NQ.jpeg",
+    "excerpt": "Every developer knows the drill: starting a new app is exciting until you hit the authentication wall. Building a secure, reliable, and feature-rich authentication system — complete with registration, email…",
+    "readingMinutes": 3
+  },
+  {
+    "title": "Long Press for Power: Unlocking iOS and Android App Shortcuts in React Native",
+    "url": "https://mobigaurav.medium.com/long-press-for-power-unlocking-ios-and-android-app-shortcuts-in-react-native-74d677592ff2",
+    "date": "2025-11-28",
+    "tags": [
+      "ios",
+      "javascript",
+      "react-native"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/1024/1*quxbiRJxFEJOnA-5MbpV8Q.png",
+    "excerpt": "Every time a user interacts with your app, they are looking for the fastest path to their goal. On mobile, the long press on the app icon is one of the most powerful and underutilized gestures. By holding down your…",
+    "readingMinutes": 4
+  },
+  {
+    "title": "Building PulseMind: A Mindful Wellness App Powered by SwiftUI and Apple HealthKit",
+    "url": "https://mobigaurav.medium.com/building-pulsemind-a-mindful-wellness-app-powered-by-swiftui-and-apple-healthkit-796f6c08d94f",
+    "date": "2025-07-25",
+    "tags": [
+      "ios-app-development",
+      "healthy-lifestyle",
+      "digital-health"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/1024/1*0D8Ix0kTqmVfMusfgt_GaQ.png",
+    "excerpt": "In today’s fast-paced world, managing stress and staying mindful are more important than ever. That’s exactly why I created PulseMind — a wellness app designed to help users understand their stress levels, build…",
+    "readingMinutes": 2
+  },
+  {
+    "title": "Cryptographic hash functions & Attacks",
+    "url": "https://mobigaurav.medium.com/cryptographic-hash-functions-attacks-26d929c17c22",
+    "date": "2024-09-07",
+    "tags": [
+      "hashing-and-salting",
+      "bitcoin",
+      "passwords"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/1024/1*KpMBb2Tb53j2lWcQLndjHw.jpeg",
+    "excerpt": "In this blog we will discuss on few popular algorithm used for securing the information and will touch on some of the popular attacks which makes this algorithm vulnerable. Here is the outline for the topic>",
+    "readingMinutes": 6
+  },
+  {
+    "title": "Cryptography 101- Random numbers",
+    "url": "https://mobigaurav.medium.com/cryptography-101-random-numbers-4d4bf1a8cea8",
+    "date": "2024-08-30",
+    "tags": [
+      "random-number-generation",
+      "random-number-generator",
+      "cybersecurity"
+    ],
+    "image": null,
+    "excerpt": "Cryptography and random numbers are closely intertwined in the field of secure communications and data protection. Here’s a breakdown of their relationship and the roles they play:",
+    "readingMinutes": 3
+  },
+  {
+    "title": "Introduction to Apache Hadoop and Apache Spark",
+    "url": "https://mobigaurav.medium.com/introduction-to-hadoop-and-spark-aca66c99ae9f",
+    "date": "2024-06-17",
+    "tags": [
+      "apache-hadoop",
+      "big-data-and-analytics",
+      "big-data"
+    ],
+    "image": "https://cdn-images-1.medium.com/max/460/1*20ejgr5kDSrBU0NlD-8HGA.png",
+    "excerpt": "Apache Hadoop and Apache Spark are both open-source data processing frameworks that can process and analyze large amounts of data. They are both distributed systems that can scale to process data, and are made up of…",
+    "readingMinutes": 11
+  }
+]

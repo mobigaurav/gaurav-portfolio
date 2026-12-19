@@ -12,16 +12,16 @@ const __dirname = path.dirname(__filename);
 const BLOG_DIR = path.join(__dirname, "../content/blog");
 const PUBLIC_DIR = path.join(__dirname, "../public");
 
-const SITE_URL = "https://your-deployed-site.com"; // Replace this
+const SITE_URL =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app";
 const AUTHOR = {
   name: "Gaurav Kumar",
-  email: "mobigaurav@gmail.com",
   link: SITE_URL,
 };
 
 const feed = new Feed({
-  title: "Gaurav's Blog",
-  description: "AI, Mobile, SaaS and Architecture Insights",
+  title: "Gaurav Kumar — Writing",
+  description: "Case studies and engineering deep-dives on AI, mobile and AWS.",
   id: SITE_URL,
   link: SITE_URL,
   language: "en",
@@ -32,19 +32,22 @@ const feed = new Feed({
   author: AUTHOR,
 });
 
-const files = fs.readdirSync(BLOG_DIR);
+const posts = fs
+  .readdirSync(BLOG_DIR)
+  .filter((filename) => /\.mdx?$/.test(filename))
+  .map((filename) => {
+    const { content, data } = matter(fs.readFileSync(path.join(BLOG_DIR, filename), "utf8"));
+    return { slug: filename.replace(/\.mdx?$/, ""), content, data };
+  })
+  .sort((a, b) => String(b.data.date).localeCompare(String(a.data.date)));
 
-files.forEach((filename) => {
-  const filePath = path.join(BLOG_DIR, filename);
-  const fileContent = fs.readFileSync(filePath, "utf8");
-  const { content, data } = matter(fileContent);
-
-  const slug = filename.replace(/\\.mdx$/, "");
+posts.forEach(({ slug, content, data }) => {
   feed.addItem({
     title: data.title || slug,
     id: `${SITE_URL}/blog/${slug}`,
     link: `${SITE_URL}/blog/${slug}`,
     description: data.description || content.slice(0, 140),
+    category: data.category ? [{ name: data.category }] : undefined,
     date: new Date(data.date || Date.now()),
     author: [AUTHOR],
   });

@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Gaurav Kumar — apps & portfolio
 
-## Getting Started
-
-First, run the development server:
+One Next.js site for the portfolio and every app: product pages, store links, privacy policies, terms, support and account-deletion pages.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Adding or updating an app
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Every app is one entry in [`lib/apps.ts`](lib/apps.ts). The home page, `/apps`, the app page, the footer, the sitemap and the legal pages all read from it.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. Put the icon (512×512 PNG) and any store screenshots (720px wide JPG) in `public/apps/<slug>/`.
+2. Add an entry to `apps` with a unique `slug`, brand `theme` colours, features and store links.
+3. Use `status: "building"` for an app that is not out yet. It shows in "In the workshop".
+4. Add `privacy`, `terms`, `deleteAccount` and `support` to publish those pages, or point `legalLinks` at pages hosted elsewhere.
 
-## Learn More
+Pages created for an app:
 
-To learn more about Next.js, take a look at the following resources:
+| Page | Path |
+| --- | --- |
+| Product page | `/apps/<slug>` |
+| Privacy policy | `/apps/<slug>/privacy` |
+| Terms of use | `/apps/<slug>/terms` |
+| Support | `/apps/<slug>/support` |
+| Delete account | `/apps/<slug>/delete-account` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Mind Pulse+ keeps its original policy URLs under `/policies/pulsemind/` because the App Store listing links to them.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Configuration
 
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+`NEXT_PUBLIC_SITE_URL` sets the canonical URL used in metadata, the sitemap and the RSS feed. Run `npm run generate:rss` after adding a post to `content/blog/`.
