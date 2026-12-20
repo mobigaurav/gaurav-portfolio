@@ -1030,6 +1030,47 @@ export const apps: AppEntry[] = [
       },
     ],
     stack: ["Ionic 9", "Angular 22", "Capacitor 9", "Node.js", "Amazon Cognito", "OpenAI", "Amazon Bedrock", "S3 + CDN"],
+    privacy: {
+      intro: "This policy describes the public StoryWorld guest library for iOS and Android. StoryWorld is provided by Gaurav Kumar.",
+      sections: [
+        {
+          title: "Using the library",
+          body: "You can browse, read and listen without creating an account. The app does not ask for a child's name, birthday or profile. Account sign-in and AI story creation are not available in this release.",
+        },
+        {
+          title: "Information stored on your device",
+          body: "StoryWorld stores reading preferences and whether you completed the welcome guide on your device. The app does not sync these settings to another device. You can remove the app's stored data through your device settings.",
+        },
+        {
+          title: "Delivering stories and audio",
+          body: "The online library is delivered using Amazon Web Services. When you request a catalog entry, story or recording, the delivery service processes the request and connection information, including your IP address, to respond.",
+        },
+        {
+          title: "Contacting support",
+          body: "If you use the separate support form, the information you choose to send is used to respond to your request. Please have a parent or guardian contact us and avoid including information that identifies a child. Use StoryWorld's support page for privacy questions or requests about information you sent us.",
+        },
+      ],
+    },
+    terms: {
+      intro: "These terms cover the StoryWorld guest library provided by Gaurav Kumar.",
+      sections: [
+        {
+          title: "Using StoryWorld",
+          body: "The stories and recordings are available for personal reading and listening. They may include material owned by their respective creators or rights holders. Please obtain any necessary permission before redistributing or reusing that material.",
+        },
+        {
+          title: "Library availability",
+          body: "The online library requires an internet connection. Titles may change as the library is updated. The app includes a starter library that can be used offline.",
+        },
+        {
+          title: "Questions and feedback",
+          body: "Use the StoryWorld support page to report a playback issue, suggest a correction or ask about these terms.",
+        },
+      ],
+    },
+    support: {
+      blurb: "Need help with StoryWorld? Include your device, app version and the story or lullaby title if relevant. Please do not include personal information about a child.",
+    },
   },
 ];
 
