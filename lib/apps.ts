@@ -979,6 +979,7 @@ export const apps: AppEntry[] = [
   },
   {
     slug: "story-world",
+    icon: "/apps/story-world/icon.png",
     name: "Story World",
     status: "building",
     category: "Kids · Bedtime",
