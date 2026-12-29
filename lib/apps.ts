@@ -941,12 +941,17 @@ export const apps: AppEntry[] = [
     ],
     platforms: ["iOS", "Android"],
     theme: {
-      accent: "#e9c46a",
-      accent2: "#34d399",
-      glow: "rgba(233, 196, 106, 0.3)",
-      iconBg: "#0d1411",
+      accent: "#a33b24",
+      accent2: "#c4a574",
+      glow: "rgba(163, 59, 36, 0.32)",
+      iconBg: "#f3ede3",
     },
-    concept: "dhan",
+    icon: "/apps/dhan-ai/icon.png",
+    screens: [
+      { src: "/apps/dhan-ai/screen-01.jpg", alt: "Dhan Today with the monthly move and cash buffer" },
+      { src: "/apps/dhan-ai/screen-02.jpg", alt: "Dhan Picture with cash, debts, and household totals" },
+      { src: "/apps/dhan-ai/screen-03.jpg", alt: "Dhan Connect, a read-only bank connection" },
+    ],
     highlights: [
       { value: "US + India", label: "from the first release" },
       { value: "0", label: "trades placed, ever" },
@@ -974,8 +979,106 @@ export const apps: AppEntry[] = [
         body: "Context for patience, not a trigger to trade.",
       },
     ],
-    stack: ["Expo", "React Native", "FastAPI", "AWS Lambda", "Cognito", "Neon Postgres", "RevenueCat"],
-    disclaimer: "Informational and educational only. Not investment advice. Not a broker-dealer. Not a bank.",
+    stack: ["Expo", "React Native", "FastAPI", "AWS Lambda", "Cognito", "Neon Postgres", "Plaid"],
+    disclaimer: "Informational and educational only. Not investment advice. Not a broker-dealer. Not a bank. Not a tax preparer.",
+    privacy: {
+      updated: "December 29, 2026",
+      intro:
+        "Dhan AI is an educational financial assistant. It does not hold money, place trades, or sell financial data. This page is the privacy policy for Dhan AI.",
+      sections: [
+        {
+          title: "What we collect, and why",
+          body: [
+            "Country of residence. Later actions follow the rules of where you live. This is a country you choose, not a location trace. Dhan does not read the phone’s GPS.",
+            "Currency. All of your amounts are kept in one currency, taken from the country you chose.",
+            "Income, essential costs, and other expenses. These set the monthly surplus and the cash buffer.",
+            "Freedom amount. This is the monthly life you want once work is optional.",
+            "Bank balances. These show how many months of essentials you already have.",
+            "Debts and rates. Payments set the surplus. The rate decides whether extra money goes to that debt.",
+            "Investments. These count toward the freedom target.",
+            "People you add. Stored because you entered them. They do not get an account, email, or notification. A child is a role and an age band, not a birth date, address, or government identifier.",
+            "Age, only for early retirement. Used only to sketch an earlier retirement date. It is not stored as a birthday.",
+            "Email, when you sign in. Apple or Google may be used instead. Production sign-in is Amazon Cognito. Dhan does not store the password.",
+            "Bank connection. Read-only balances and transactions. In supported countries this is Plaid. In India, paste or Android SMS until Account Aggregator is connected. Dhan does not keep a raw SMS after it has parsed the amount, direction, and merchant.",
+          ],
+        },
+        {
+          title: "What we do not collect",
+          body: "We do not collect continuous location, device contacts, government identifiers, or payment card numbers.",
+        },
+        {
+          title: "Where it lives",
+          body: "The picture is stored in Neon Postgres in us-east-1, encrypted in transit and at rest, with one account unable to read another. Identity is Amazon Cognito. The app is built with Expo. Legal pages for Dhan live on this site.",
+        },
+        {
+          title: "Who processes it",
+          body: "Amazon Web Services runs sign-in and the API. Neon stores the encrypted picture. Plaid provides a read-only bank connection where Plaid is the rail. A vendor receives only what its purpose needs. The identity vendor receives the sign-in identifier, not the money picture.",
+        },
+        {
+          title: "Your controls",
+          body: "You can export the picture and the current plan, disconnect a bank, delete a typed account or debt, and delete the picture or the account. After delete, Dhan does not show that picture again. Backup copies are removed within 30 days. The steps are on the delete account page.",
+        },
+        {
+          title: "What we do not do",
+          body: "We do not sell financial data, use it to train a public model, or build an advertising profile from it. Support staff do not have a default view of a customer picture.",
+        },
+      ],
+    },
+    terms: {
+      updated: "December 29, 2026",
+      intro: "By using Dhan AI you agree to these terms and the privacy policy. If you do not agree, do not use the app.",
+      sections: [
+        {
+          title: "What Dhan is",
+          body: "Dhan provides educational information about personal finance from facts you share or from a read-only connection you approve. It is not a bank, broker, custodian, investment adviser, or tax preparer. It does not hold your money or place trades.",
+        },
+        {
+          title: "The plan",
+          body: "A plan is guidance from your numbers and labeled assumptions. It is not a promise of a return or a freedom date, and it is not a substitute for a licensed adviser in your country.",
+        },
+        {
+          title: "Tax papers",
+          body: "The tax organizer lists figures Dhan already has. It is not a tax return and not tax advice.",
+        },
+        {
+          title: "Country",
+          body: "You choose the country of residence. Dhan uses that choice for currency, education, headlines, and the bank connection. It does not follow the phone’s GPS.",
+        },
+        {
+          title: "Your data",
+          body: "You can export or delete the picture, disconnect a bank, and delete the account. Deleting removes the picture from Dhan, with backups cleared within 30 days.",
+        },
+        {
+          title: "Plus",
+          body: "Plus, when a charge is offered, is a subscription for early-retirement sketches on the same numbers. Launch access includes those sketches. A later charge goes through the platform payment sheet. Dhan does not store a card number.",
+        },
+        {
+          title: "Contact",
+          body: "Questions about these terms can be sent through the Dhan AI support page on this site.",
+        },
+      ],
+    },
+    deleteAccount: {
+      intro: "You can delete the Dhan picture and the account from the app. Deletion runs when you confirm it.",
+      steps: [
+        "Open Dhan AI and sign in.",
+        "Open You, then Export or delete.",
+        "Confirm delete.",
+      ],
+      deleted: [
+        "The household picture, balances, debts, investments, and activity.",
+        "The current plan and saved snapshots.",
+        "The bank connection token stored for that account.",
+      ],
+      kept: [
+        "Nothing from the picture after backups are cleared, within 30 days.",
+        "A store subscription, if Plus is later purchased, until you cancel it in the App Store or Google Play.",
+      ],
+      note: "Deleting the Dhan account does not cancel a store subscription.",
+    },
+    support: {
+      blurb: "A plan figure that looks wrong, a bank connection that will not finish, or a privacy request. Dhan is not a broker and cannot place a trade.",
+    },
   },
   {
     slug: "story-world",
