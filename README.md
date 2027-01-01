@@ -1,4 +1,4 @@
-# Gaurav Kumar — apps & portfolio
+# NoventraLabs — apps & studio
 
 One Next.js site for the portfolio and every app: product pages, store links, privacy policies, terms, support and account-deletion pages.
 
@@ -27,6 +27,10 @@ Pages created for an app:
 | Delete account | `/apps/<slug>/delete-account` |
 
 Mind Pulse+ keeps its original policy URLs under `/policies/pulsemind/` because the App Store listing links to them.
+
+## System design
+
+How the site is built, and the Vercel deploy steps, are in [`docs/system-design.md`](docs/system-design.md).
 
 ## Configuration
 

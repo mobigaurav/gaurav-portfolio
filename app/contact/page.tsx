@@ -10,7 +10,7 @@ import { PageHero } from "@/components/section";
 
 export const metadata: Metadata = {
   title: "Contact",
-  description: "Work with Gaurav Kumar, or get help with one of his apps.",
+  description: "Work with NoventraLabs, or get help with one of our apps.",
 };
 
 const channels = [
@@ -31,7 +31,7 @@ export default function ContactPage() {
             Let&apos;s build something <em className="text-dim">careful</em>.
           </>
         }
-        lead="Architecture reviews, AI features, a mobile app from zero to both stores — or just a question about one of mine."
+        lead="Architecture reviews, AI features, a mobile app from zero to both stores — or just a question about one of ours."
       />
 
       <section className="shell grid gap-10 lg:grid-cols-[1.25fr_0.75fr]">

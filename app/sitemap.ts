@@ -15,6 +15,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   return [
     url("/"),
     url("/apps"),
+    url("/founder"),
     url("/blog"),
     url("/contact"),
     url("/policies/pulsemind/privacy"),

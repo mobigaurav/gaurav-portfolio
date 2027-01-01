@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import type { CSSProperties } from "react";
 import {
@@ -6,7 +5,6 @@ import {
   ArrowUpRight,
   Check,
   Cloud,
-  Layers,
   MessageSquareQuote,
   Plus,
   ShieldCheck,
@@ -62,27 +60,12 @@ const principles = [
   {
     icon: Smartphone,
     title: "Every store, day one",
-    body: "iOS, iPadOS, watchOS and Android from a single team of one — with Siri, widgets and Assistant where they earn their place.",
+    body: "iOS, iPadOS, watchOS and Android from one founding studio — with Siri, widgets and Assistant where they earn their place.",
   },
   {
     icon: Cloud,
     title: "Lean by design",
     body: "Serverless on AWS — API Gateway, Lambda, Neon. Products idle for near zero and scale when people show up.",
-  },
-];
-
-const capabilities = [
-  {
-    title: "Mobile",
-    items: ["Swift & SwiftUI, watchOS", "Kotlin & Android", "React Native & Expo", "Flutter", "Ionic, Angular & Capacitor", "StoreKit, Play Billing, RevenueCat"],
-  },
-  {
-    title: "AI",
-    items: ["Retrieval-augmented generation", "LangChain, Bedrock, OpenAI", "pgvector & Pinecone", "MCP servers", "On-device vision"],
-  },
-  {
-    title: "Cloud & web",
-    items: ["AWS Lambda, API Gateway, Cognito", "FastAPI & Python", "Postgres, Mongo, Redis", "Next.js & React", "CI/CD to both app stores"],
   },
 ];
 
@@ -121,7 +104,7 @@ export default function Home() {
       <section className="pt-32">
         <div className="shell">
           <SectionHeading
-            eyebrow="How I build"
+            eyebrow="How we build"
             title={
               <>
                 Four rules every app <em className="text-dim">ships</em> with.
@@ -142,7 +125,7 @@ export default function Home() {
         </div>
       </section>
 
-      <About />
+      <Company />
 
       {posts.length > 0 && (
         <section className="pt-32">
@@ -198,7 +181,7 @@ function Hero() {
 
         <Reveal delay={80}>
           <h1 className="display mx-auto mt-8 max-w-5xl text-[3.25rem] text-paper sm:text-7xl md:text-[5.5rem]">
-            I build AI apps that{" "}
+            We build AI apps that{" "}
             <em className="text-gradient pr-1" style={{ "--brand": "#fb923c", "--brand-2": "#6cc4a1" } as CSSProperties}>
               earn
             </em>{" "}
@@ -208,8 +191,8 @@ function Hero() {
 
         <Reveal delay={160}>
           <p className="mx-auto mt-7 max-w-2xl text-lg leading-8 text-dim">
-            I&apos;m Gaurav Kumar — a solution architect and AI + mobile engineer. I design, build and ship products
-            for scripture, health, memories, entertainment and bedtime — end to end.
+            NoventraLabs is a founding studio. We design, build and ship products for scripture, health, memories,
+            entertainment and bedtime — end to end — and we are just getting started.
           </p>
         </Reveal>
 
@@ -217,8 +200,8 @@ function Hero() {
           <Link href="#apps" className="btn btn-primary h-12 px-6">
             Explore the apps <ArrowRight className="size-4" />
           </Link>
-          <Link href="/contact" className="btn btn-ghost h-12 px-6">
-            Work with me
+          <Link href="/founder" className="btn btn-ghost h-12 px-6">
+            Meet the founder
           </Link>
         </Reveal>
 
@@ -348,7 +331,7 @@ function Workshop({ apps: building }: { apps: AppEntry[] }) {
           eyebrow="In the workshop"
           title={
             <>
-              What I&apos;m building <em className="text-dim">next</em>.
+              What we&apos;re building <em className="text-dim">next</em>.
             </>
           }
           lead="New products get a home here the day they are announced — and grow into a full page with store links, policies and support when they ship."
@@ -405,72 +388,50 @@ function Workshop({ apps: building }: { apps: AppEntry[] }) {
   );
 }
 
-function About() {
+const ambitions = [
+  {
+    title: "What we do",
+    body: "We take one real problem at a time — a verse you can check, a health answer with a source, a photo book a family can keep — and ship it as a product people can download.",
+  },
+  {
+    title: "What we create",
+    body: "Native and cross-platform apps, the AI layers behind them, and the store pages, policies and support that make a product trustworthy after launch. Everything lives here.",
+  },
+  {
+    title: "Where we are going",
+    body: "A studio of careful products, not a catalogue of demos. The next apps join this site the day they are announced, and the ambition is a lasting company built around work that holds up.",
+  },
+];
+
+function Company() {
   return (
     <section id="about" className="scroll-mt-20 pt-32">
-      <div className="shell grid gap-14 lg:grid-cols-[0.9fr_1.1fr] lg:gap-20">
-        <Reveal className="relative">
-          <div className="relative mx-auto aspect-[4/5] max-w-sm overflow-hidden rounded-[2rem] border border-line">
-            <Image src="/profile.jpg" alt="Gaurav Kumar" fill sizes="(min-width: 1024px) 400px, 80vw" className="object-cover" />
-            <div className="absolute inset-0 bg-gradient-to-t from-ink via-transparent to-transparent" />
-            <div className="absolute inset-x-5 bottom-5">
-              <p className="text-lg font-semibold text-paper">Gaurav Kumar</p>
-              <p className="text-sm text-dim">Solution Architect · AI + Mobile</p>
-            </div>
-          </div>
-          <div className="glow -bottom-10 left-1/2 -z-10 h-56 w-72 -translate-x-1/2 bg-violet-500/20" />
-        </Reveal>
-
-        <div>
-          <SectionHeading
-            eyebrow="About"
-            title={
-              <>
-                Architect by trade. <em className="text-dim">Maker</em> by habit.
-              </>
-            }
-          />
-          <Reveal delay={80} className="mt-6 space-y-4 text-base leading-7 text-dim">
-            <p>
-              I&apos;ve spent my career designing systems that have to work — native iOS and Android apps, cloud
-              backends, and lately the AI layers that sit between them. I build intelligent apps across Swift,
-              Kotlin, React, React Native, Python and AWS.
-            </p>
-            <p>
-              The apps on this site are where I put that into practice: every one designed, engineered, shipped and
-              supported by me — from the vector index to the App Store screenshot.
-            </p>
-          </Reveal>
-
-          <Reveal delay={140} className="mt-10 grid gap-6 sm:grid-cols-3">
-            {capabilities.map((c) => (
-              <div key={c.title}>
-                <p className="flex items-center gap-2 text-sm font-semibold text-paper">
-                  <Layers className="size-4 text-faint" /> {c.title}
-                </p>
-                <ul className="mt-3 space-y-2">
-                  {c.items.map((item) => (
-                    <li key={item} className="text-sm text-dim">
-                      {item}
-                    </li>
-                  ))}
-                </ul>
-              </div>
-            ))}
-          </Reveal>
-
-          <Reveal delay={200} className="mt-10 flex flex-wrap gap-3">
-            <a href={site.resume} target="_blank" rel="noopener noreferrer" className="btn btn-primary">
-              Download résumé
-            </a>
-            <a href={site.linkedin} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-              LinkedIn <ArrowUpRight className="size-4" />
-            </a>
-            <a href={site.github} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">
-              GitHub <ArrowUpRight className="size-4" />
-            </a>
-          </Reveal>
+      <div className="shell">
+        <SectionHeading
+          eyebrow="NoventraLabs"
+          title={
+            <>
+              A founding studio. <em className="text-dim">Careful</em> products.
+            </>
+          }
+          lead="NoventraLabs exists to design, build and support AI apps that people keep on their phones. The products already live here; the company is the home they share."
+        />
+        <div className="mt-14 grid gap-4 md:grid-cols-3">
+          {ambitions.map((item, i) => (
+            <Reveal key={item.title} delay={i * 80} className="glass rounded-2xl p-6">
+              <h3 className="text-base font-semibold text-paper">{item.title}</h3>
+              <p className="mt-3 text-sm leading-6 text-dim">{item.body}</p>
+            </Reveal>
+          ))}
         </div>
+        <Reveal delay={200} className="mt-10 flex flex-wrap items-center gap-3">
+          <Link href="/founder" className="btn btn-primary">
+            About the founder <ArrowRight className="size-4" />
+          </Link>
+          <Link href="/contact" className="btn btn-ghost">
+            Work with us
+          </Link>
+        </Reveal>
       </div>
     </section>
   );
@@ -493,7 +454,7 @@ function ClosingCta() {
               ?
             </h2>
             <p className="relative mx-auto mt-5 max-w-xl text-base leading-7 text-dim">
-              Architecture reviews, AI features, or a whole app from zero to both stores. I reply to every message.
+              Architecture reviews, AI features, or a whole app from zero to both stores. We reply to every message.
             </p>
             <div className="relative mt-10 flex flex-wrap justify-center gap-3">
               <Link href="/contact" className="btn btn-primary h-12 px-6">

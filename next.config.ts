@@ -29,6 +29,7 @@ const nextConfig: NextConfig = {
       { source: "/istreamx", destination: "/apps/istreamx", permanent: false },
       { source: "/truthdare", destination: "/apps/dare-truth", permanent: false },
       { source: "/storyworld", destination: "/apps/story-world", permanent: false },
+      { source: "/about", destination: "/founder", permanent: true },
       { source: "/blog/pulsemind", destination: "/blog/how-mind-pulse-was-built", permanent: true },
       { source: "/blog/ai-in-mobile-development", destination: "/blog", permanent: true },
     ];

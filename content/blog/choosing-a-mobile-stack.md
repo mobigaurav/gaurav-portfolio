@@ -19,7 +19,7 @@ Framework debates usually compare renderers and benchmarks. In practice, the sta
 | Arogya AI | Expo | Health integrations on both platforms, fast iteration |
 | Dhan AI | Expo | iOS and Android the same week for the US and India |
 | Memory Book+ | Flutter | Books and collage studio painted identically on both phones |
-| Dare & Truth | Flutter | Custom animated UI, small team, both stores |
+| Truth & Dare + | Flutter | Custom animated UI, small team, both stores |
 | Story World | Ionic 9, Angular 22, Capacitor 9 | Content-first reader with a large existing Angular codebase |
 
 No single answer appears in that table — and that is the point.
@@ -40,7 +40,7 @@ My rule for Dhan AI was blunt: *do not learn a new language on a money app.*
 
 ### 3. How custom is the rendering?
 
-Flutter draws every pixel itself, which is exactly what you want when the product *is* the rendering. In Memory Book+, the book, the collage studio, the paywall and the AI lab are written once and painted by the same engine on both phones; native code is reserved for the camera roll, purchases, sign-in and the video encoder. Dare & Truth is mostly custom animated cards. Flutter keeps both consistent across platforms with very little platform-specific code.
+Flutter draws every pixel itself, which is exactly what you want when the product *is* the rendering. In Memory Book+, the book, the collage studio, the paywall and the AI lab are written once and painted by the same engine on both phones; native code is reserved for the camera roll, purchases, sign-in and the video encoder. Truth & Dare + is mostly custom animated cards. Flutter keeps both consistent across platforms with very little platform-specific code.
 
 React Native renders real native views, which feels right for forms, lists and system-styled screens — most of a typical product.
 

@@ -1,5 +1,5 @@
 ---
-title: "How Dare & Truth was built: a party game with remote content and no accounts"
+title: "How Truth & Dare + was built: a party game with remote content and no accounts"
 description: "A Flutter and Riverpod game that updates its prompts without an app release — bundled content, a CDN-hosted catalog, Firebase Remote Config, deterministic daily prompts, and a one-time purchase."
 date: "2026-12-19"
 category: "Case study"
@@ -8,7 +8,7 @@ order: 6
 tags: ["Flutter", "Riverpod", "Firebase", "Offline-first"]
 ---
 
-Dare & Truth is the classic party game, done carefully: free Party mode with clean, fun and spicy filters, player rotation and favorites, and a Couples mode unlocked with a single lifetime purchase. There is no sign-up and no personal data — you open it and play.
+Truth & Dare + is the classic party game, done carefully: a home hub, free Party mode with clean, fun and optional 18+ spicy filters, player rotation and favorites, and a Couples mode unlocked with a single lifetime purchase. There is no sign-up and no personal data — you open it and play.
 
 A game like this lives or dies on its content. The engineering goal was simple to state: **ship new prompts without shipping a new build, and never show an empty screen.**
 
@@ -57,7 +57,7 @@ Ads are interstitials shown every *N* prompts, and *N* is a Remote Config value 
 
 ## Privacy
 
-No account, no name, no contacts. Player names and preferences are stored locally. Analytics are limited to anonymous product events and crash reports, and the [privacy policy](/apps/dare-truth/privacy) states exactly that.
+No account, no name, no contacts. Player names, onboarding choices and the Spicy 18+ confirmation are stored locally. Analytics are limited to anonymous product events and crash reports, and the [privacy policy](/apps/dare-truth/privacy) states exactly that.
 
 ## Takeaways
 

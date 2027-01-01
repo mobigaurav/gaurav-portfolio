@@ -36,7 +36,7 @@ export function ContactForm({ topic, topics }: { topic?: string; topics?: string
       <div className="glass flex flex-col items-start gap-4 rounded-3xl p-8">
         <CheckCircle2 className="size-8 text-emerald-400" />
         <h3 className="text-xl font-semibold text-paper">Message sent.</h3>
-        <p className="text-sm leading-6 text-dim">Thank you — I&apos;ll get back to you soon, usually within a couple of days.</p>
+        <p className="text-sm leading-6 text-dim">Thank you — we&apos;ll get back to you soon, usually within a couple of days.</p>
         <button type="button" onClick={() => setStatus("idle")} className="btn btn-ghost mt-2">
           Send another
         </button>
@@ -76,7 +76,7 @@ export function ContactForm({ topic, topics }: { topic?: string; topics?: string
           name="message"
           required
           rows={6}
-          placeholder={topic ? "What happened, and on which device?" : "Tell me about your idea or question…"}
+          placeholder={topic ? "What happened, and on which device?" : "Tell us about your idea or question…"}
           className={cn(field, "resize-y")}
         />
       </label>
@@ -84,7 +84,7 @@ export function ContactForm({ topic, topics }: { topic?: string; topics?: string
         <p className="text-xs text-faint" aria-live="polite">
           {status === "error" ? (
             <span className="text-red-400">
-              Something went wrong. Please try again in a moment, or reach me on LinkedIn.
+              Something went wrong. Please try again in a moment, or reach us on LinkedIn.
             </span>
           ) : (
             "Your details are only used to reply to you."
