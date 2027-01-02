@@ -1,14 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0">
     <channel>
-        <title>Gaurav Kumar — Writing</title>
+        <title>NoventraLabs — Writing</title>
         <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app</link>
         <description>Case studies and engineering deep-dives on AI, mobile and AWS.</description>
-        <lastBuildDate>Sat, 19 Dec 2026 07:04:41 GMT</lastBuildDate>
+        <lastBuildDate>Fri, 01 Jan 2027 15:28:43 GMT</lastBuildDate>
         <docs>https://validator.w3.org/feed/docs/rss2.html</docs>
         <generator>Next.js RSS generator</generator>
         <language>en</language>
-        <copyright>© 2026 Gaurav</copyright>
+        <copyright>© 2027 NoventraLabs</copyright>
+        <item>
+            <title><![CDATA[How iStreamX was built: a native SwiftUI player for playlists you already own]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</guid>
+            <pubDate>Wed, 30 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[Parsing real-world M3U files, signing in to Xtream providers, playing streams that demand custom headers, casting with Google Cast and AirPlay, and a free player supported by a banner ad.]]></description>
+            <category>Case study</category>
+        </item>
+        <item>
+            <title><![CDATA[How Dhan AI was built: a freedom plan that never holds the money]]></title>
+            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dhan-ai-was-built</link>
+            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dhan-ai-was-built</guid>
+            <pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+            <description><![CDATA[A worldwide money companion on Expo, one FastAPI Lambda, Cognito, and Neon Postgres. Figures stay in tested Decimal code, unknown stays unknown, and the phone never sees a bank token.]]></description>
+            <category>Case study</category>
+        </item>
         <item>
             <title><![CDATA[How Arogya AI was built: a wellness companion on a near-zero idle budget]]></title>
             <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-arogya-ai-was-built</link>
@@ -18,19 +34,11 @@
             <category>Case study</category>
         </item>
         <item>
-            <title><![CDATA[How Dare & Truth was built: a party game with remote content and no accounts]]></title>
+            <title><![CDATA[How Truth & Dare + was built: a party game with remote content and no accounts]]></title>
             <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dare-truth-was-built</link>
             <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-dare-truth-was-built</guid>
             <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
             <description><![CDATA[A Flutter and Riverpod game that updates its prompts without an app release — bundled content, a CDN-hosted catalog, Firebase Remote Config, deterministic daily prompts, and a one-time purchase.]]></description>
-            <category>Case study</category>
-        </item>
-        <item>
-            <title><![CDATA[How iStreamX was built: a native SwiftUI player for playlists you already own]]></title>
-            <link>https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</link>
-            <guid isPermaLink="false">https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app/blog/how-istreamx-was-built</guid>
-            <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
-            <description><![CDATA[Parsing real-world M3U files, signing in to Xtream providers, playing streams that demand custom headers, casting with Google Cast and AirPlay, and a one-time purchase instead of a subscription.]]></description>
             <category>Case study</category>
         </item>
         <item>

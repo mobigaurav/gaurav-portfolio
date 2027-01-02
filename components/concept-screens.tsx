@@ -179,13 +179,13 @@ function StreamScreen() {
       <StatusBar />
       <div className="mt-5 flex items-center justify-between px-4">
         <p className="text-[17px] font-semibold tracking-tight">Stream</p>
-        <span className="grid size-6 place-items-center rounded-full bg-white/[0.07] text-violet-300">
+        <span className="grid size-6 place-items-center rounded-full bg-white/[0.07] text-amber-300">
           <Cast className="size-3" />
         </span>
       </div>
 
       <div className="relative mx-3.5 mt-3 overflow-hidden rounded-2xl">
-        <div className="aspect-video bg-[radial-gradient(120%_120%_at_20%_10%,#6d4aff_0%,#1b1440_45%,#0b0c10_100%)]" />
+        <div className="aspect-video bg-[radial-gradient(120%_120%_at_20%_10%,#f5b847_0%,#3a2a10_45%,#0b0c10_100%)]" />
         <div className="absolute inset-0 flex flex-col justify-between p-2.5">
           <span className="inline-flex w-fit items-center gap-1 rounded-full bg-black/40 px-1.5 py-0.5 text-[7.5px] font-semibold tracking-wider uppercase backdrop-blur">
             <span className="size-1 rounded-full bg-rose-400" /> Live
@@ -209,7 +209,7 @@ function StreamScreen() {
         {["All", "News", "Sports", "Movies", "Kids"].map((g, i) => (
           <span
             key={g}
-            className={`shrink-0 rounded-full px-2 py-0.5 text-[8.5px] font-medium ${i === 0 ? "bg-violet-400 text-[#140c2c]" : "bg-white/[0.06] text-white/60"}`}
+            className={`shrink-0 rounded-full px-2 py-0.5 text-[8.5px] font-medium ${i === 0 ? "bg-amber-300 text-[#1a1206]" : "bg-white/[0.06] text-white/60"}`}
           >
             {g}
           </span>
@@ -224,7 +224,7 @@ function StreamScreen() {
               <p className="truncate text-[10px] font-semibold">{c.name}</p>
               <p className="text-[8px] text-white/45">{c.group}</p>
             </div>
-            <Heart className={`size-3 ${c.fav ? "fill-violet-400 text-violet-400" : "text-white/30"}`} />
+            <Heart className={`size-3 ${c.fav ? "fill-amber-300 text-amber-300" : "text-white/30"}`} />
           </div>
         ))}
       </div>

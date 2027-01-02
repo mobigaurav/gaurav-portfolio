@@ -23,7 +23,7 @@ export default function AppsPage() {
             Every app, <em className="text-dim">one</em> home.
           </>
         }
-        lead="Features, downloads, privacy policies, terms and support for everything I ship — kept together so you never have to hunt for a link."
+        lead="Features, downloads, privacy policies, terms and support for everything NoventraLabs ships — kept together so you never have to hunt for a link."
       />
 
       <section className="shell">

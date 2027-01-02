@@ -9,7 +9,7 @@ import { site } from "@/lib/site";
 
 const nav = [
   { href: "/apps", label: "Apps" },
-  { href: "/#about", label: "About" },
+  { href: "/founder", label: "Founder" },
   { href: "/blog", label: "Writing" },
   { href: "/contact", label: "Contact" },
 ];
@@ -36,12 +36,12 @@ export function SiteHeader() {
       )}
     >
       <div className="shell flex h-16 items-center justify-between">
-        <Link href="/" className="group flex items-center gap-3" aria-label="Gaurav Kumar — home">
+        <Link href="/" className="group flex items-center gap-3" aria-label={`${site.name} — home`}>
           <span className="relative grid size-8 place-items-center overflow-hidden rounded-[10px] bg-paper text-[13px] font-semibold tracking-tight text-ink">
-            GK
+            {site.mark}
           </span>
           <span className="text-sm font-medium tracking-tight text-paper">
-            Gaurav Kumar
+            {site.name}
             <span className="ml-2 hidden text-faint sm:inline">/ apps</span>
           </span>
         </Link>
@@ -51,7 +51,7 @@ export function SiteHeader() {
             const active =
               item.href === "/apps"
                 ? pathname.startsWith("/apps")
-                : item.href !== "/#about" && pathname.startsWith(item.href);
+                : pathname.startsWith(item.href);
             return (
               <Link
                 key={item.href}

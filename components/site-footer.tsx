@@ -10,12 +10,12 @@ export function SiteFooter() {
         <div className="max-w-xs">
           <Link href="/" className="flex items-center gap-3">
             <span className="grid size-8 place-items-center rounded-[10px] bg-paper text-[13px] font-semibold text-ink">
-              GK
+              {site.mark}
             </span>
-            <span className="text-sm font-medium text-paper">Gaurav Kumar</span>
+            <span className="text-sm font-medium text-paper">{site.name}</span>
           </Link>
           <p className="mt-4 text-sm leading-6 text-dim">
-            An independent studio of one, shipping AI products to the App Store, Google Play and the web.
+            A founding studio shipping careful AI products to the App Store, Google Play and the web.
           </p>
           <div className="mt-6 flex gap-2">
             <a href={site.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub" className="grid size-9 place-items-center rounded-full border border-line text-dim transition hover:text-paper">
@@ -41,7 +41,7 @@ export function SiteFooter() {
 
         <FooterCol title="Studio">
           <FooterLink href="/apps">All apps</FooterLink>
-          <FooterLink href="/#about">About</FooterLink>
+          <FooterLink href="/founder">Founder</FooterLink>
           <FooterLink href="/blog">Writing</FooterLink>
           <FooterLink href="/contact">Contact</FooterLink>
           <FooterLink href={site.resume}>Résumé</FooterLink>
@@ -55,7 +55,7 @@ export function SiteFooter() {
         </FooterCol>
       </div>
       <div className="shell flex flex-col gap-2 border-t border-line py-6 text-xs text-faint sm:flex-row sm:items-center sm:justify-between">
-        <p>© {new Date().getFullYear()} Gaurav Kumar. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} {site.name}. All rights reserved.</p>
         <p>Built with Next.js · Designed for every screen.</p>
       </div>
     </footer>

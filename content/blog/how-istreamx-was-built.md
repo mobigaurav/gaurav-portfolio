@@ -1,7 +1,7 @@
 ---
 title: "How iStreamX was built: a native SwiftUI player for playlists you already own"
-description: "Parsing real-world M3U files, signing in to Xtream providers, playing streams that demand custom headers, casting with Google Cast and AirPlay, and a one-time purchase instead of a subscription."
-date: "2026-12-19"
+description: "Parsing real-world M3U files, signing in to Xtream providers, playing streams that demand custom headers, casting with Google Cast and AirPlay, and a free player supported by a banner ad."
+date: "2026-12-30"
 category: "Case study"
 app: "istreamx"
 order: 5
@@ -15,16 +15,20 @@ It is a fully native app — Swift and SwiftUI with AVKit — and a good example
 ## Architecture
 
 ```text
-SwiftUI views (MVVM) — Stream · History · Favorites · More
+SwiftUI views — Watch · History · Favorites · More
   ├─ M3UParser         text → [ChannelInfo]
   ├─ XtreamPlaylist    server + credentials → playlist URL
   ├─ Favorites / History managers (on-device)
   ├─ PlayerView        AVPlayer with per-channel HTTP headers
   ├─ Cast              Google Cast SDK + AirPlay route picker
-  └─ PurchaseManager   StoreKit, one-time unlock with a 7-day trial
+  └─ Banner            Google AdMob under the tab bar
 ```
 
-There is no backend. Playlists are fetched from the URL the user provides and parsed on the device.
+There is no backend. Playlists are fetched from the URL the user provides and parsed on the device. Favorites, history, and the last channel stay in on-device storage.
+
+## A player the store can review
+
+The first production build could have grown a public catalog of live channels. That is the wrong product for the App Store: the app would be distributing streams it does not own. iStreamX stayed a player. Nothing plays until the person pastes a playlist or signs in to a provider they already have. The legal pages say the same thing in plain language.
 
 ## M3U in the real world
 
@@ -47,29 +51,37 @@ Parsing runs off the main thread, so even a playlist with thousands of entries n
 
 ## Xtream sign-in
 
-Many providers hand out a server, username and password instead of a link. The app builds the standard playlist URL from those, adding a scheme if the user omitted it, trimming trailing slashes, and percent-encoding the credentials with `&`, `=`, `?` and `+` removed from the allowed set — a password containing `&` would otherwise silently break the query string. The password field is cleared from the form once the playlist loads.
+Many providers hand out a server, username and password instead of a link. The app builds the standard playlist URL from those, adding a scheme if the user omitted it, trimming trailing slashes, and percent-encoding the credentials with `&`, `=`, `?` and `+` removed from the allowed set — a password containing `&` would otherwise silently break the query string. History masks that password on screen.
 
 ## Playback that respects headers
 
 AVPlayer accepts custom HTTP headers through `AVURLAsset` options. When a channel declares a user agent or referrer, the player builds an asset with those headers; otherwise it uses a plain item. Without this, a large share of real-world streams simply refuse to play.
 
+The player itself is landscape, with mute and volume, next and previous, a sleep timer, audio and subtitle tracks, picture in picture, and AirPlay. A Cast button stays on screen while the picture plays.
+
 ## Casting
 
-Two ecosystems, one button:
+Two ecosystems, one session:
 
 - **Google Cast** for Chromecast and Google TV, sending the stream URL, title and artwork as media information to the receiver.
 - **AirPlay** through the system route picker for Apple TV and AirPlay-enabled televisions.
 
-When a cast session is active, switching channels on the phone switches the TV instead.
+When a cast session is active, switching channels on the phone switches the TV instead. Local network permission is requested only so the phone can find those devices.
 
-## Monetization without a subscription
+## Free, with a banner
 
-iStreamX uses a single non-consumable purchase through StoreKit, after a seven-day trial. Premium unlocks favorites and Chromecast casting and removes the banner ad — one purchase, kept on that Apple ID, with a restore button. For a utility, people strongly prefer paying once; it also means there is no server-side entitlement to maintain. The price shown is always the store's localized price.
+Favorites, history, and Chromecast used to sit behind a one-time purchase. The current build leaves that purchase code in the project and turns the gates off, so every feature is available. A Google banner sits under the tabs, and More can hide it. That keeps the player free without asking for an account.
 
-## Legal by design
+## Legal pages live with the other apps
 
-Because the app plays whatever a user loads, the product and its in-app legal center are explicit: iStreamX does not sell, bundle or host any channels, nothing plays until you add a playlist or sign in to a provider you already have, and you are responsible for having the right to watch the streams you add. History masks provider passwords on screen, and playlists never leave the device.
+Privacy, terms, and support are not buried in a one-off site. They live on this portfolio, next to the other apps:
+
+- [Privacy Policy](/apps/istreamx/privacy)
+- [Terms of Use](/apps/istreamx/terms)
+- [Support](/apps/istreamx/support)
+
+The app opens those pages from More. Because the app plays whatever a user loads, the copy is explicit: iStreamX does not sell, bundle or host any channels, and you are responsible for having the right to watch the streams you add.
 
 ## Takeaways
 
-For media apps, robustness lives in the parser and the player configuration. Treat every input format as hostile, normalize early, keep state per item, and test against the ugliest real files you can find.
+For media apps, robustness lives in the parser and the player configuration. Treat every input format as hostile, normalize early, keep state per item, and test against the ugliest real files you can find. Keep the product a player, keep the playlists on the device, and put the legal pages where a reviewer — and a user — can actually open them.

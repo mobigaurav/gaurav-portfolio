@@ -623,18 +623,23 @@ export const apps: AppEntry[] = [
     ],
     platforms: ["iPhone", "iPad"],
     theme: {
-      accent: "#a78bfa",
-      accent2: "#67e8f9",
-      glow: "rgba(139, 92, 246, 0.34)",
-      iconBg: "#eef0f3",
+      accent: "#f5b847",
+      accent2: "#f54a59",
+      glow: "rgba(245, 184, 71, 0.34)",
+      iconBg: "#050505",
     },
     icon: "/apps/istreamx/icon.png",
-    concept: "stream",
+    screens: [
+      { src: "/apps/istreamx/screen-01.jpg", alt: "iStreamX Watch tab with an M3U playlist loaded and channels grouped by category" },
+      { src: "/apps/istreamx/screen-02.jpg", alt: "iStreamX Favorites tab with saved channels" },
+      { src: "/apps/istreamx/screen-03.jpg", alt: "iStreamX More tab with support and legal pages" },
+      { src: "/apps/istreamx/screen-04.jpg", alt: "iStreamX Xtream sign-in with server, username, and password fields" },
+    ],
     appStore: "https://apps.apple.com/us/app/istreamx/id6737782720",
     highlights: [
       { value: "M3U + Xtream", label: "playlists, parsed on the device" },
       { value: "2", label: "casting systems: Chromecast and AirPlay" },
-      { value: "1", label: "purchase — no subscription" },
+      { value: "Free", label: "favorites, history, and casting included" },
     ],
     features: [
       {
@@ -650,7 +655,12 @@ export const apps: AppEntry[] = [
       {
         icon: Cast,
         title: "Chromecast and AirPlay",
-        body: "Send a channel to the TV with its title and logo. Switch channels from the phone while you watch on the big screen.",
+        body: "Send a channel or a video from this iPhone to the TV. Switch from the phone while you watch on the big screen.",
+      },
+      {
+        icon: ListVideo,
+        title: "Videos from this iPhone",
+        body: "Choose a video from Photos or Files, play it in the app, and Cast or AirPlay it when you want the TV.",
       },
       {
         icon: Heart,
@@ -668,37 +678,29 @@ export const apps: AppEntry[] = [
         body: "No account. Playlists, history and favorites stay on your device and are never uploaded.",
       },
     ],
-    plans: [
-      { name: "Free", price: "Free", body: "Load playlists and watch, with a small banner ad." },
-      { name: "Premium", price: "One-time", body: "Favorites, Chromecast and no ads — yours on your Apple ID, with restore." },
-    ],
-    stack: ["Swift", "SwiftUI", "AVKit", "Google Cast SDK", "AirPlay", "StoreKit", "AdMob"],
+    stack: ["Swift", "SwiftUI", "AVKit", "Google Cast SDK", "AirPlay", "AdMob"],
     disclaimer:
       "iStreamX does not sell, bundle or host any channels. You are responsible for having the right to play every stream you add.",
     privacy: {
-      updated: "November 30, 2026",
+      updated: "December 30, 2026",
       intro:
         "iStreamX (“we”, “the app”) is a player for playlists you add yourself. This policy explains what the app stores and what third parties may receive. There is no account to create.",
       sections: [
         {
           title: "Information you add",
-          body: "Playlist addresses, Xtream server details, history, favorites, and the last channel you played are stored on this device. A playlist address can include a provider username and password. History masks that password on screen. We do not upload your playlists or channel list to our servers.",
-        },
-        {
-          title: "Purchases",
-          body: "Premium is a one-time purchase handled by Apple. We do not receive your card number. The app remembers the unlock on this device and can restore it from your Apple ID.",
+          body: "Playlist addresses, Xtream server details, history, favorites, the last channel you played, and videos you choose from this iPhone are stored on this device. A playlist address can include a provider username and password. History masks that password on screen. We do not upload your playlists, channel list, or local videos to our servers.",
         },
         {
           title: "Advertising",
-          body: "The free version can show ads through Google AdMob. Google may collect a device identifier, approximate location, and how you interact with an ad so it can show and measure ads. Premium turns ads off. Google’s privacy policy is at https://policies.google.com/privacy.",
+          body: "iStreamX shows ads through Google AdMob. Google may collect a device identifier, approximate location, and how you interact with an ad so it can show and measure ads. Google’s privacy policy is at https://policies.google.com/privacy.",
         },
         {
           title: "Casting and the local network",
-          body: "Chromecast and AirPlay look for devices on your local network. That discovery stays between this phone and the device you pick. Stream playback goes to the address in your playlist.",
+          body: "Chromecast and AirPlay look for devices on your local network. That discovery stays between this phone and the device you pick. Playlist playback goes to the address in your playlist. A video from this iPhone is played here, sent with AirPlay, or shared with a Chromecast over your local Wi-Fi only.",
         },
         {
           title: "How we use this",
-          body: "We use the on-device data to play what you saved, remember favorites, and restore a purchase. We do not sell personal information.",
+          body: "We use the on-device data to play what you saved and remember favorites. We do not sell personal information.",
         },
         {
           title: "Children",
@@ -706,7 +708,7 @@ export const apps: AppEntry[] = [
         },
         {
           title: "Your choices",
-          body: "Turn advertisements off in More, or remove them with Premium. Delete a playlist from History. Uninstalling the app removes the playlists, favorites, and unlock flag stored on the device. A purchase can be restored from the same Apple ID.",
+          body: "Delete a playlist from History. Delete a local video from Watch. Uninstalling the app removes the playlists, favorites, and local videos stored on the device.",
         },
         {
           title: "Contact",
@@ -715,22 +717,22 @@ export const apps: AppEntry[] = [
       ],
     },
     terms: {
-      updated: "November 30, 2026",
+      updated: "December 30, 2026",
       intro: "By downloading or using iStreamX you agree to these terms. If you do not agree, do not use the app.",
       sections: [
         {
           title: "What the app is",
-          body: "iStreamX plays M3U and Xtream playlists that you supply. It is a player. It is not a television service, and it does not include a catalog of live channels. You are responsible for having the right to play every stream you add.",
+          body: "iStreamX plays M3U and Xtream playlists that you supply, and videos you choose from this iPhone. It is a player. It is not a television service, and it does not include a catalog of live channels. You are responsible for having the right to play every stream or video you add.",
         },
         { title: "Eligibility", body: "You must be at least 13 years old and allowed to use the app where you live." },
         {
-          title: "Premium",
-          body: "Premium is a one-time, non-consumable purchase, not a subscription. It unlocks favorites, Chromecast, and an ad-free player. Apple processes the payment. Restore it from More or the purchase screen with the same Apple ID. Refunds follow Apple’s rules.",
+          title: "Price",
+          body: "iStreamX is free to download and use. Favorites, history, and casting are included.",
         },
-        { title: "Advertising", body: "The free version may show ads. You can hide them in More. Buying Premium removes them." },
+        { title: "Advertising", body: "The app shows a banner ad under the tabs." },
         {
           title: "Acceptable use",
-          body: "Do not use the app to break the law, to interfere with someone else’s service, or to bypass a purchase. Do not reverse engineer the app except where the law allows it.",
+          body: "Do not use the app to break the law or to interfere with someone else’s service. Do not reverse engineer the app except where the law allows it.",
         },
         {
           title: "Streams",
@@ -738,7 +740,7 @@ export const apps: AppEntry[] = [
         },
         {
           title: "The app is provided as is",
-          body: "To the extent the law allows, we are not liable for lost streams, a purchase that Apple declines, or damage from using the app.",
+          body: "To the extent the law allows, we are not liable for lost streams or damage from using the app.",
         },
         {
           title: "Changes",
@@ -748,20 +750,20 @@ export const apps: AppEntry[] = [
       ],
     },
     support: {
-      blurb: "A playlist that will not load, a cast that will not connect, or a purchase to restore.",
+      blurb: "A playlist that will not load, a cast that will not connect, or a question about privacy.",
     },
   },
   {
     slug: "dare-truth",
-    name: "Dare & Truth",
+    name: "Truth & Dare +",
     status: "live",
     category: "Games · Party",
     tagline: "The party game, done properly.",
     summary:
-      "Truth or dare for friends and couples — clean, fun or spicy filters, player rotation, a daily prompt, and a Couples mode unlocked once, for life.",
+      "Truth or dare for friends and couples — a home hub, clean, fun or optional 18+ spicy filters, player rotation, a daily prompt, and a Couples mode unlocked once, for life.",
     story: [
-      "Party games live or die on their prompts. Dare & Truth ships a curated library that updates without an app release, never repeats a prompt within a round, and lets the group pick the heat: clean, fun or spicy.",
-      "There is no sign-up and no personal data. Open it, add players, and pass the phone.",
+      "Party games live or die on their prompts. Truth & Dare + ships a curated library that updates without an app release, never repeats a prompt within a round, and lets the group pick the heat: clean, fun or spicy.",
+      "There is no sign-up and no personal data. Open it, add players, and pass the phone. Spicy prompts stay hidden until someone confirms they are 18 or older.",
     ],
     platforms: ["iPhone", "iPad"],
     theme: {
@@ -772,7 +774,7 @@ export const apps: AppEntry[] = [
     },
     icon: "/apps/dare-truth/icon.png",
     screens: [
-      { src: "/apps/dare-truth/screen-01.jpg", alt: "Dare & Truth party mode showing a dare prompt with clean, fun and spicy filters" },
+      { src: "/apps/dare-truth/screen-01.jpg", alt: "Truth & Dare + party mode showing a dare prompt with clean, fun and spicy filters" },
       { src: "/apps/dare-truth/screen-02.jpg", alt: "A truth prompt in party mode" },
       { src: "/apps/dare-truth/screen-03.jpg", alt: "The daily party prompt" },
     ],
@@ -791,7 +793,7 @@ export const apps: AppEntry[] = [
       {
         icon: SlidersHorizontal,
         title: "Pick the heat",
-        body: "Clean, fun or spicy — combine filters to match the room.",
+        body: "Clean or fun for the room. Spicy stays optional and unlocks only after an 18+ confirmation.",
       },
       {
         icon: Shuffle,
@@ -811,7 +813,7 @@ export const apps: AppEntry[] = [
       {
         icon: Lock,
         title: "Nothing to sign up for",
-        body: "Favorites and preferences stay on your device. Analytics are anonymous.",
+        body: "Favorites, onboarding choices, player names and the Spicy unlock stay on your device. Analytics are anonymous.",
       },
     ],
     plans: [
@@ -820,21 +822,21 @@ export const apps: AppEntry[] = [
     ],
     stack: ["Flutter", "Riverpod", "Firebase Remote Config", "Firebase Analytics", "Crashlytics", "AdMob", "In-app purchase", "S3 + CDN"],
     privacy: {
-      updated: "January 2025",
+      updated: "December 2026",
       intro:
-        "Thank you for using Dare & Truth (“we”, “our”, or “the App”). This Privacy Policy explains how we collect, use, and protect information when you use the app. By using the App, you agree to the collection and use of information in accordance with this policy.",
+        "Thank you for using Truth & Dare + (“we”, “our”, or “the App”). This Privacy Policy explains how we collect, use, and protect information when you use the app. By using the App, you agree to the collection and use of information in accordance with this policy.",
       sections: [
         {
           title: "Information you provide",
           body: [
             "The app does not require account creation.",
             "We do not collect names, email addresses, phone numbers, or passwords.",
-            "Favorites and preferences are stored locally on your device.",
+            "Favorites, player names, onboarding choices, the Spicy unlock preference, and other preferences are stored locally on your device.",
           ],
         },
         {
           title: "Analytics",
-          body: "We use analytics tools such as Firebase Analytics to collect app usage events (screen views, button taps), feature usage (Party mode, Couples mode, daily prompts) and anonymous device identifiers. This data is aggregated and anonymized and cannot be used to identify you personally.",
+          body: "We use analytics tools such as Firebase Analytics to collect app usage events (screen views, button taps), feature usage (Home, Party mode, Couples mode, daily prompts, onboarding and Spicy unlock) and anonymous device identifiers. This data is aggregated and anonymized and cannot be used to identify you personally.",
         },
         {
           title: "Crash reports",
@@ -858,7 +860,7 @@ export const apps: AppEntry[] = [
         },
         {
           title: "Children’s privacy",
-          body: "Dare & Truth is intended for users 13 years of age and older. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us through the support page.",
+          body: "Truth & Dare + is intended for users 13 years of age and older. Spicy prompts are optional suggestive text and stay hidden until a user confirms they are 18 years of age or older. That confirmation is stored locally on the device. We do not knowingly collect personal information from children under 13. If you believe a child has provided personal data, please contact us through the support page.",
         },
         {
           title: "Data security",
@@ -872,13 +874,13 @@ export const apps: AppEntry[] = [
           title: "Changes to this policy",
           body: "We may update this Privacy Policy from time to time. Any changes will be posted on this page.",
         },
-        { title: "Contact", body: "Questions about this policy can be sent through the Dare & Truth support page on this site." },
+        { title: "Contact", body: "Questions about this policy can be sent through the Truth & Dare + support page on this site." },
       ],
     },
     terms: {
-      updated: "January 2025",
+      updated: "December 2026",
       intro:
-        "By downloading or using Dare & Truth, you agree to be bound by these Terms of Use. If you do not agree, please do not use the app.",
+        "By downloading or using Truth & Dare +, you agree to be bound by these Terms of Use. If you do not agree, please do not use the app.",
       sections: [
         {
           title: "Description of service",
@@ -887,12 +889,13 @@ export const apps: AppEntry[] = [
             "Couples mode prompts (a Premium feature).",
             "Daily rotating prompts.",
             "Favorites and locally stored preferences.",
+            "Optional Spicy text prompts behind an age confirmation.",
             "All content is provided for entertainment purposes only.",
           ],
         },
         {
           title: "Eligibility",
-          body: "You must be at least 13 years old and legally permitted to use the app in your country.",
+          body: "You must be at least 13 years old and legally permitted to use the app in your country. Spicy prompts are intended for users 18 years of age and older. They remain hidden until you confirm your age. You can hide Spicy again in Settings.",
         },
         {
           title: "Premium purchase",
@@ -904,7 +907,7 @@ export const apps: AppEntry[] = [
         },
         {
           title: "Content disclaimer",
-          body: "Prompts may be playful, bold, or suggestive. Users are responsible for how they interpret and act on prompts, and we are not responsible for actions taken based on app content. Use common sense and respect personal boundaries.",
+          body: "Prompts may be playful, bold, or suggestive. Spicy prompts are optional text and require an 18+ confirmation. Users are responsible for how they interpret and act on prompts, and we are not responsible for actions taken based on app content. Use common sense and respect personal boundaries.",
         },
         {
           title: "Intellectual property",
@@ -920,11 +923,11 @@ export const apps: AppEntry[] = [
           body: "We may update these Terms periodically. Continued use of the app constitutes acceptance of the updated terms.",
         },
         { title: "Governing law", body: "These Terms are governed by the laws applicable in your jurisdiction." },
-        { title: "Contact", body: "Questions about these terms can be sent through the Dare & Truth support page on this site." },
+        { title: "Contact", body: "Questions about these terms can be sent through the Truth & Dare + support page on this site." },
       ],
     },
     support: {
-      blurb: "A purchase to restore, a prompt that missed the mark, or an idea for the next pack.",
+      blurb: "A purchase to restore, a prompt that missed the mark, a Spicy unlock question, or an idea for the next pack.",
     },
   },
   {

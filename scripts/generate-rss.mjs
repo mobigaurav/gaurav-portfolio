@@ -15,18 +15,18 @@ const PUBLIC_DIR = path.join(__dirname, "../public");
 const SITE_URL =
   process.env.NEXT_PUBLIC_SITE_URL || "https://gaurav-portfolio-gaurav-kumars-projects-4cec24f5.vercel.app";
 const AUTHOR = {
-  name: "Gaurav Kumar",
+  name: "NoventraLabs",
   link: SITE_URL,
 };
 
 const feed = new Feed({
-  title: "Gaurav Kumar — Writing",
+  title: "NoventraLabs — Writing",
   description: "Case studies and engineering deep-dives on AI, mobile and AWS.",
   id: SITE_URL,
   link: SITE_URL,
   language: "en",
   favicon: `${SITE_URL}/favicon.ico`,
-  copyright: `© ${new Date().getFullYear()} Gaurav`,
+  copyright: `© ${new Date().getFullYear()} NoventraLabs`,
   updated: new Date(),
   generator: "Next.js RSS generator",
   author: AUTHOR,
